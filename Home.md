@@ -34,4 +34,13 @@ cd R1_spatial_distribution_average
 Rscript R1_spatial_distribution_average.R
 cd ..
 ```
-5. Run spin tests in Matlab
+5. Run spin tests in Matlab (scripts to run begin with run_). Set working directory to ./spin_test/scripts/
+```
+matlab run_spatial_distribution_average.m
+matlab run_R1_spatial_distribution_average.m
+matlab run_lin_age_effect.m
+matlab run_BigBrain.m
+matlab run_AHBA.m
+```
+
+
